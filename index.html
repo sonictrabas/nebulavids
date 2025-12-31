@@ -5,70 +5,125 @@
 <title>Watch Full Video</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Meta FB Safe -->
+<!-- FB SAFE META -->
 <meta name="description" content="Watch the full video here">
 <meta property="og:title" content="Watch Full Video">
-<meta property="og:description" content="Click to continue">
+<meta property="og:description" content="Tap to watch and join the group">
 <meta property="og:type" content="website">
 
 <style>
-body {
-  margin: 0;
+body{
+  margin:0;
   font-family: Arial, Helvetica, sans-serif;
-  background: linear-gradient(135deg,#000,#1a1a1a);
-  color: #fff;
-  height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background:#0f0f0f;
+  color:#fff;
 }
-
-.container {
-  text-align: center;
-  padding: 30px;
-  max-width: 420px;
+.container{
+  max-width:720px;
+  margin:auto;
+  padding:15px;
 }
-
-h1 {
-  font-size: 28px;
-  margin-bottom: 10px;
+h1{
+  text-align:center;
+  margin-bottom:15px;
 }
-
-p {
-  opacity: 0.85;
+.video-box{
+  position:relative;
+  padding-bottom:56.25%;
+  height:0;
+  overflow:hidden;
+  background:#000;
+  border-radius:8px;
 }
-
-.btn {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 15px 40px;
-  background: #ff004f;
-  color: #fff;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 50px;
-  font-size: 16px;
+.video-box iframe,
+.video-box video{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
 }
-
-.note {
-  font-size: 12px;
-  margin-top: 20px;
-  opacity: 0.6;
+.banner{
+  margin:20px 0;
+  text-align:center;
+}
+.banner img{
+  max-width:100%;
+  border-radius:6px;
+}
+.join-btn{
+  display:block;
+  text-align:center;
+  margin:25px auto;
+  padding:14px 30px;
+  background:#1877f2;
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:40px;
+  max-width:280px;
+}
+.footer{
+  text-align:center;
+  font-size:12px;
+  opacity:0.6;
+  margin-top:20px;
 }
 </style>
 </head>
 
 <body>
-  <div class="container">
-    <h1>🎥 Full Video</h1>
-    <p>Tap the button below to continue 👇</p>
 
-    <!-- GANTI LINK TUJUAN -->
-    <a class="btn" href="https://condenseddisgustingconform.com/d968drwn1s?key=b074bab9d3d0de408cab9f71d75aaea4">WATCH NOW</a>
+<div class="container">
 
-    <div class="note">
-      Video may take a moment to load
-    </div>
+  <h1>🎥 Watch Full Video</h1>
+
+  <div class="video-box">
+    <!-- <video src="https://cdn.videy.co/BAZjKFND1.mp4" controls></video> -->
+
+    <!-- OPSI 2: EMBED (YouTube / Stream) -->
+    <iframe src="VIDEO_EMBED_LINK"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
   </div>
+
+  <div class="banner">
+    <center><script type="text/javascript">
+	atOptions = {
+		'key' : '3e7aa4ddaa03932b9be3938f7805c343',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<br>
+<script type="text/javascript" src="//condenseddisgustingconform.com/3e7aa4ddaa03932b9be3938f7805c343/invoke.js"></script></center>
+    </a>
+  </div>
+
+  <a class="join-btn" href="https://www.facebook.com/groups/33491961410419649/" target="_blank">
+    👉 Join Our Facebook Group
+  </a>
+
+  <div class="footer">
+    <!-- Histats.com  (div with counter) --><div id="histats_counter"></div>
+   <!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,4659554,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img alt="" border="0" src="//sstatic1.histats.com/0.gif?4659554&amp;101"></a></noscript>
+<!-- Histats.com  END  -->
+  </div>
+
+</div>
+
 </body>
 </html>
